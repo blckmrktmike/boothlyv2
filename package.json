@@ -1,0 +1,16 @@
+{
+  "name": "boothly-electron",
+  "version": "1.0.0",
+  "description": "Simple photo viewer for Sony A1 FTP booth",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^30.0.0"
+  },
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "sharp": "^0.33.0"
+  }
+}
